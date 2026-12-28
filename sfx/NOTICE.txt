@@ -1,4 +1,6 @@
 /*
+Original game Foley created with Sound: punch, hook, smash, body, swipe, cast, clack, slam.
+The following notice covers the UI signals clear, foldedAreas, quickFixes, success, taskCompleted and warning.
 VS Code accessibility signals, Microsoft Corporation
 https://github.com/microsoft/vscode/tree/main/src/vs/platform/accessibilitySignal/browser/media
 Local copies from Antigravity IDE, resources/app/out/vs/platform/accessibilitySignal/browser/media

@@ -1,0 +1,1091 @@
+[
+  {
+    "file": "festival-0.mp3",
+    "text": "와! 이제 축제 시작이다!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "excited cheer",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "festival-1.mp3",
+    "text": "다 됐다! 고마워!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "relieved and grateful",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "yard-0.mp3",
+    "text": "어… 여기서부터 뛰면 돼?",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "hesitant and shy",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "yard-1.mp3",
+    "text": "좋아, 한 번 해 보자.",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "eager",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "rage-0.mp3",
+    "text": "나도 이제 안 참아!",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "angry shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "rage-1.mp3",
+    "text": "이번엔 안 물러나.",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "quiet determination",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "enemy-0.mp3",
+    "text": "우리 같이 연습할래?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "friendly invitation",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "enemy-1.mp3",
+    "text": "좋아, 한 판 해 보자!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "playful challenge",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "enemy-2.mp3",
+    "text": "이번엔 내가 이길 거야!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "competitive",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "boss-0.mp3",
+    "text": "오, 좀 하는데?",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "impressed",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "boss-1.mp3",
+    "text": "잠깐, 진심이야?",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "startled",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "win-0.mp3",
+    "text": "와, 방금 봤어?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "amazed",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "win-1.mp3",
+    "text": "쟤 언제 저렇게 세졌어?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "incredulous",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "lap-0.mp3",
+    "text": "오, 기록 괜찮은데?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "impressed",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "lap-1.mp3",
+    "text": "야, 너 꽤 빠르다!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "excited",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "break-0.mp3",
+    "text": "종 쳤다! 매점 가자.",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "excited shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "boss-0-0.mp3",
+    "text": "야, 여기 지나가려면 내 허락부터 받아.",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "smug, sneering with a scoff",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "boss-0-1.mp3",
+    "text": "뭐야, 길 잃었냐?",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "mocking, amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "boss-0-2.mp3",
+    "text": "또 왔냐? 참 끈질기네.",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "cocky, dismissive drawl",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "boss-0-3.mp3",
+    "text": "겨우 그 속도로 날 잡겠다고?",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "taunting with a sarcastic laugh",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "boss-0-4.mp3",
+    "text": "제법인데? 그래도 나한텐 안 돼.",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "condescending, chuckling",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "boss-0-5.mp3",
+    "text": "딱 한 대만 맞혀 봐. 할 수 있겠어?",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "arrogant, challenging sneer",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "boss-1-0.mp3",
+    "text": "우리 반에서 나한테 덤비는 건 네가 처음이네.",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "smug, sneering with a scoff",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "boss-1-1.mp3",
+    "text": "거기, 내 자리거든? 비켜.",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "mocking, amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "boss-1-2.mp3",
+    "text": "공부나 하지, 왜 또 왔냐?",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "cocky, dismissive drawl",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "boss-1-3.mp3",
+    "text": "네 실력은 딱 꼴등이야.",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "taunting with a sarcastic laugh",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "boss-1-4.mp3",
+    "text": "좀 늘었네? 내가 가르쳐 줄까?",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "condescending, chuckling",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "boss-1-5.mp3",
+    "text": "시험 끝. 넌 탈락이야.",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "arrogant, challenging sneer",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "boss-2-0.mp3",
+    "text": "내 간식에 눈독 들였냐?",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "smug, sneering with a scoff",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "boss-2-1.mp3",
+    "text": "줄 서. 내 뒤로.",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "mocking, amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "boss-2-2.mp3",
+    "text": "또 너야? 간식 식겠다.",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "cocky, dismissive drawl",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "boss-2-3.mp3",
+    "text": "우유 한 팩이면 넌 끝이야.",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "taunting with a sarcastic laugh",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "boss-2-4.mp3",
+    "text": "어쭈, 내 빵까지 노리시겠다?",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "condescending, chuckling",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "boss-2-5.mp3",
+    "text": "다 먹을 때까지 거기 서 있어.",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "arrogant, challenging sneer",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "boss-3-0.mp3",
+    "text": "네가 피구왕을 이기겠다고?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "smug, sneering with a scoff",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "boss-3-1.mp3",
+    "text": "몸이나 풀고 와라, 꼬맹아.",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "mocking, amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "boss-3-2.mp3",
+    "text": "공 보이긴 하냐?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "cocky, dismissive drawl",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "boss-3-3.mp3",
+    "text": "한 손으로도 충분하겠네.",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "taunting with a sarcastic laugh",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "boss-3-4.mp3",
+    "text": "제법 뛰네. 이제 진짜 던진다?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "condescending, chuckling",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "boss-3-5.mp3",
+    "text": "너한텐 이 정도면 과분하지.",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "arrogant, challenging sneer",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "boss-4-0.mp3",
+    "text": "여기까지 오느라 고생했네. 이제 내려가.",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "smug, sneering with a scoff",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "boss-4-1.mp3",
+    "text": "내 자리가 탐나냐?",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "mocking, amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "boss-4-2.mp3",
+    "text": "아직도 네가 이길 것 같아?",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "cocky, dismissive drawl",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "boss-4-3.mp3",
+    "text": "봐주는 것도 이번이 마지막이야.",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "taunting with a sarcastic laugh",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "boss-4-4.mp3",
+    "text": "고개 들어. 누가 짱인지 보여 줄게.",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "condescending, chuckling",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "boss-4-5.mp3",
+    "text": "어디, 네 실력 좀 보자.",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "arrogant, challenging sneer",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "move-charge.mp3",
+    "text": "비켜라!",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "move-bag.mp3",
+    "text": "가방이나 받아!",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "move-chalk.mp3",
+    "text": "피해 보시지!",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "move-chair.mp3",
+    "text": "의자 맛 좀 봐!",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "move-push.mp3",
+    "text": "저리 가!",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "move-milk.mp3",
+    "text": "우유나 먹어!",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "move-ball.mp3",
+    "text": "이것도 받아 봐!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "move-slam.mp3",
+    "text": "깔아 뭉개 주지!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "move-guard.mp3",
+    "text": "뻔하거든!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "move-corner.mp3",
+    "text": "딱 걸렸어!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "boss-snack.mp3",
+    "text": "간식 먹고도 널 이겨.",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "cocky taunting battle shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "boss-low.mp3",
+    "text": "흥, 아직 한참 남았거든?",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "scoffing, breathless but still haughty",
+    "model": "s3-pro-free",
+    "zone": 4,
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "low-0.mp3",
+    "text": "흥, 아직 한참 남았거든?",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "scoffing, breathless but still haughty",
+    "model": "s3-pro-free",
+    "zone": 0,
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "low-1.mp3",
+    "text": "흥, 아직 한참 남았거든?",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "scoffing, breathless but still haughty",
+    "model": "s3-pro-free",
+    "zone": 1,
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "low-2.mp3",
+    "text": "흥, 아직 한참 남았거든?",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "scoffing, breathless but still haughty",
+    "model": "s3-pro-free",
+    "zone": 2,
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "low-3.mp3",
+    "text": "흥, 아직 한참 남았거든?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "scoffing, breathless but still haughty",
+    "model": "s3-pro-free",
+    "zone": 3,
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "fear-0.mp3",
+    "text": "헉, 우리 짱 이긴 걔다!",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "gasps in terror, hushed panic",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "fear-1.mp3",
+    "text": "자, 잠깐만! 난 그냥 지나가던 길이야!",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "terrified, stammering and pleading",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "fear-2.mp3",
+    "text": "야, 도망가! 빨리!",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "frightened panicked shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "fear-3.mp3",
+    "text": "미안해! 나 좀 봐줘!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "pleading, trembling voice",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "fear-4.mp3",
+    "text": "어, 어어? 왜 이쪽으로 와?",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "nervous stutter, startled",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "student-0-0.mp3",
+    "text": "종 치기 전에 한 판 끝내자!",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "playful and energetic",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "student-0-1.mp3",
+    "text": "가방 무겁다고 봐주기 없기다!",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "cheeky teasing grin",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "student-0-2.mp3",
+    "text": "딱 한 페이지만 더 읽고 하자.",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "student-0-3.mp3",
+    "text": "복도에서 뛰면 벌점이야!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "excited shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "student-0-4.mp3",
+    "text": "전 학교에선 내가 짱이었어!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "cocky confident challenge",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "student-1-0.mp3",
+    "text": "이번엔 내 차례지?",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "playful and energetic",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "student-1-1.mp3",
+    "text": "네 표정, 그림으로 남겨 줄까?",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "cheeky teasing grin",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "student-1-2.mp3",
+    "text": "내 계산대로면 내가 이겨!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "student-1-3.mp3",
+    "text": "자, 오늘의 승자는 과연 누구일까요?",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "excited shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "student-1-4.mp3",
+    "text": "내 새 기술 한번 볼래?",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "cocky confident challenge",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "student-2-0.mp3",
+    "text": "빵 사러 가야 돼. 빨리 끝내자!",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "playful and energetic",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "student-2-1.mp3",
+    "text": "오늘은 내가 요리해 주지!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "cheeky teasing grin",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "student-2-2.mp3",
+    "text": "새치기는 안 된다니까!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "student-2-3.mp3",
+    "text": "간식 먹고 힘 좀 썼지!",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "excited shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "student-2-4.mp3",
+    "text": "줄 서! 네 차례는 아직이야!",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "cocky confident challenge",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "student-3-0.mp3",
+    "text": "준비 운동은 끝났어?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "playful and energetic",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "student-3-1.mp3",
+    "text": "내 발놀림 따라와 봐!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "cheeky teasing grin",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "student-3-2.mp3",
+    "text": "박자 놓치면 지는 거다!",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "student-3-3.mp3",
+    "text": "가드 올려! 간다!",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "excited shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "student-3-4.mp3",
+    "text": "날 따라잡을 수 있겠어?",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "cocky confident challenge",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "student-4-0.mp3",
+    "text": "여기 바람 좋지? 한 판 어때?",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "playful and energetic",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "student-4-1.mp3",
+    "text": "거기서 잠깐! 사진 한 장만!",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "cheeky teasing grin",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "student-4-2.mp3",
+    "text": "별 보러 왔는데 네가 왜 있어?",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "amused disbelief",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "student-4-3.mp3",
+    "text": "리듬 타면서 한번 해 볼까?",
+    "voice": "도현 Dohyeon",
+    "reference_id": "117adf85c36c41a792662458db470777",
+    "emotion": "excited shout",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.19
+  },
+  {
+    "file": "student-4-4.mp3",
+    "text": "준비 완료! 작전 개시!",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "cocky confident challenge",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "reaction-0.mp3",
+    "text": "야, 너 여기서 뭐 하냐?",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "scoffing",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "reaction-1.mp3",
+    "text": "너도 대련하러 온 거야?",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "scoffing",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "reaction-2.mp3",
+    "text": "오늘도 한 판 할래?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "playfully challenging",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "reaction-3.mp3",
+    "text": "어제처럼 봐주진 않는다!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "playfully challenging",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "reaction-4.mp3",
+    "text": "쟤 요즘 좀 세졌다며?",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "surprised whisper",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "reaction-5.mp3",
+    "text": "잠깐, 쟤 좀 달라졌는데?",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "surprised whisper",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "reaction-6.mp3",
+    "text": "어, 왔네? 길 비켜 줘.",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "nervous and cautious",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "reaction-7.mp3",
+    "text": "긴장 풀어. 인사만 하자.",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "nervous and cautious",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "reaction-8.mp3",
+    "text": "형, 오늘도 훈련하세요?",
+    "voice": "시우 Siwoo",
+    "reference_id": "69c83054095f4519b643d38b85446f27",
+    "emotion": "respectfully excited",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.16
+  },
+  {
+    "file": "reaction-9.mp3",
+    "text": "저도 한 수만 가르쳐 주세요!",
+    "voice": "지훈 Jihoon",
+    "reference_id": "1faa840246094164bf4b0b0b94ae1675",
+    "emotion": "respectfully excited",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.14
+  },
+  {
+    "file": "reaction-10.mp3",
+    "text": "저 사람이 그 전설이야?",
+    "voice": "태오 Taeo",
+    "reference_id": "2c0eeb4aaf4042d7a85843d1f6148c2c",
+    "emotion": "amazed cheering",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.15
+  },
+  {
+    "file": "reaction-11.mp3",
+    "text": "와, 전국 일 위다!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "amazed cheering",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "reaction-12.mp3",
+    "text": "오랜만이다. 이번엔 내가 앞서 갈 거야!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "confident rival",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "reaction-13.mp3",
+    "text": "기다렸어. 결승에서 보자고 했잖아.",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "confident rival",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "reaction-14.mp3",
+    "text": "내가 졌다. 다음엔 같이 뛰자!",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "out of breath friendly",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "reaction-15.mp3",
+    "text": "우리 팀에 들어올래?",
+    "voice": "준서 Junseo",
+    "reference_id": "c57e2f9342954ccc9d676b25b676f92c",
+    "emotion": "out of breath friendly",
+    "model": "s3-pro-free",
+    "pitchRatio": 1.11
+  },
+  {
+    "file": "hero-0-0.mp3",
+    "text": "이번엔 끝까지 가 볼래!",
+    "voice": "하준",
+    "model": "Sound",
+    "emotion": "training"
+  },
+  {
+    "file": "hero-0-1.mp3",
+    "text": "좋아, 내가 먼저 간다!",
+    "voice": "하준",
+    "model": "Sound",
+    "emotion": "training"
+  },
+  {
+    "file": "hero-0-2.mp3",
+    "text": "이제 그만 참을래!",
+    "voice": "하준",
+    "model": "Sound",
+    "emotion": "rage"
+  },
+  {
+    "file": "hero-0-3.mp3",
+    "text": "다들 비켜! 내가 간다!",
+    "voice": "하준",
+    "model": "Sound",
+    "emotion": "rage"
+  },
+  {
+    "file": "hero-0-4.mp3",
+    "text": "아직 안 끝났어.",
+    "voice": "하준",
+    "model": "Sound",
+    "emotion": "retry"
+  },
+  {
+    "file": "hero-0-5.mp3",
+    "text": "한 번 더 해 보자!",
+    "voice": "하준",
+    "model": "Sound",
+    "emotion": "retry"
+  },
+  {
+    "file": "hero-0-6.mp3",
+    "text": "와, 내가 해냈어!",
+    "voice": "하준",
+    "model": "Sound",
+    "emotion": "win"
+  },
+  {
+    "file": "hero-0-7.mp3",
+    "text": "이제 우리 한 팀이다!",
+    "voice": "하준",
+    "model": "Sound",
+    "emotion": "win"
+  },
+  {
+    "file": "hero-1-0.mp3",
+    "text": "천천히, 하나씩 해 보자.",
+    "voice": "유찬",
+    "model": "Sound",
+    "emotion": "training"
+  },
+  {
+    "file": "hero-1-1.mp3",
+    "text": "준비됐어. 시작하자.",
+    "voice": "유찬",
+    "model": "Sound",
+    "emotion": "training"
+  },
+  {
+    "file": "hero-1-2.mp3",
+    "text": "이번엔 내가 끝낸다!",
+    "voice": "유찬",
+    "model": "Sound",
+    "emotion": "rage"
+  },
+  {
+    "file": "hero-1-3.mp3",
+    "text": "더는 물러서지 않아!",
+    "voice": "유찬",
+    "model": "Sound",
+    "emotion": "rage"
+  },
+  {
+    "file": "hero-1-4.mp3",
+    "text": "다음엔 꼭 이긴다.",
+    "voice": "유찬",
+    "model": "Sound",
+    "emotion": "retry"
+  },
+  {
+    "file": "hero-1-5.mp3",
+    "text": "다시 가자. 할 수 있어.",
+    "voice": "유찬",
+    "model": "Sound",
+    "emotion": "retry"
+  },
+  {
+    "file": "hero-1-6.mp3",
+    "text": "이제야 좀 감이 오네.",
+    "voice": "유찬",
+    "model": "Sound",
+    "emotion": "win"
+  },
+  {
+    "file": "hero-1-7.mp3",
+    "text": "같이 가자. 내 옆에 서.",
+    "voice": "유찬",
+    "model": "Sound",
+    "emotion": "win"
+  }
+]

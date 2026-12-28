@@ -8,3 +8,27 @@ preview-build/
 *.keystore
 *.env
 .env.*
+
+.tts-deps/
+
+# Local packages and standalone web builds
+*.aab
+/jjinta-web-*.html
+/jjinta-latest.html
+/gradle-log.txt
+
+# Local audio drafts and test captures
+/sound-source/
+/combat-preview.mp3
+/jjinta-voices-*.mp3
+/qa[0-9]*/
+/v[0-9]*-*.png
+/room-*.png
+/activity-*.png
+/festival-*.png
+/*.html.png
+/charge.png
+/daily.png
+/school.png
+/weight.png
+/yard.png
