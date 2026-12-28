@@ -1,0 +1,23 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+import './build.mjs';
+const sdk=process.env.ANDROID_HOME||path.join(process.env.LOCALAPPDATA,'Android','Sdk');
+const bin=path.join(sdk,'build-tools','36.1.0');
+const lib=path.join(sdk,'platforms','android-36','android.jar');
+const dir='preview-build';
+for(const folder of ['assets','classes'])fs.mkdirSync(path.join(dir,folder),{recursive:true});
+fs.writeFileSync(dir+'/AndroidManifest.xml',"<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\" package=\"kr.jjinta.preview\" android:versionCode=\"6\" android:versionName=\"1.5\">\n <uses-sdk android:minSdkVersion=\"26\" android:targetSdkVersion=\"35\"/>\n <application android:label=\"찐따 키우기 테스트\" android:allowBackup=\"false\" android:theme=\"@android:style/Theme.Material.NoActionBar\">\n <activity android:name=\".Preview\" android:screenOrientation=\"portrait\" android:exported=\"true\" android:configChanges=\"orientation|screenSize|keyboardHidden\">\n <intent-filter><action android:name=\"android.intent.action.MAIN\"/><category android:name=\"android.intent.category.LAUNCHER\"/></intent-filter>\n </activity></application></manifest>");
+fs.writeFileSync(dir+'/Preview.java',"package kr.jjinta.preview;\nimport android.webkit.*;\nimport android.app.Activity;\nimport android.os.Bundle;\npublic class Preview extends Activity {\n  WebView view;\n  public void onCreate(Bundle state){\n    super.onCreate(state);\n    view=new WebView(this);\n    setContentView(view);\n    WebSettings settings=view.getSettings();\n    settings.setJavaScriptEnabled(true);\n    settings.setDomStorageEnabled(true);\n    settings.setAllowFileAccess(false);\n    settings.setAllowContentAccess(false);\n    settings.setBlockNetworkLoads(true);\n    view.setWebViewClient(new WebViewClient(){\n      public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest request){return true;}\n    });\n    view.loadUrl(\"file:///android_asset/index.html\");\n  }\n  protected void onPause(){view.onPause();super.onPause();}\n  protected void onResume(){super.onResume();view.onResume();}\n}");
+fs.copyFileSync('www/sounds.js',dir+'/assets/sounds.js');
+fs.writeFileSync(dir+'/assets/index.html',fs.readFileSync('www/index.html','utf8').replace(/^<link .*fonts.googleapis.*$/gm,''));
+function run(exe,...args){execFileSync(exe,args,{cwd:dir,stdio:'inherit'})}
+run('javac','--release','8','-encoding','UTF-8','-classpath',lib,'-d','classes','Preview.java');
+run('jar','cf','preview.jar','-C','classes','.');
+run('java','-cp',path.join(bin,'lib','d8.jar'),'com.android.tools.r8.D8','--lib',lib,'--min-api','26','preview.jar');
+run(path.join(bin,'aapt2.exe'),'link','-I',lib,'--manifest','AndroidManifest.xml','-A','assets','-o','raw.apk');
+run('jar','uf','raw.apk','classes.dex');
+run(path.join(bin,'zipalign.exe'),'-f','4','raw.apk','aligned.apk');
+const sign=(...args)=>run('java','-jar',path.join(bin,'lib','apksigner.jar'),...args);
+sign('sign','--ks',path.join(process.env.USERPROFILE,'.android','debug.keystore'),'--ks-pass','pass:android','--out','../jjinta-preview.apk','aligned.apk');
+sign('verify','--verbose','../jjinta-preview.apk');

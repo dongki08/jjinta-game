@@ -1,0 +1,6 @@
+{
+  "appId": "kr.jjinta.game",
+  "appName": "찐따 키우기",
+  "webDir": "www",
+  "android": { "backgroundColor": "#1d3b2e" }
+}

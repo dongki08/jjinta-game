@@ -1,0 +1,10 @@
+node_modules/
+www/
+preview-build/
+*.apk
+*.idsig
+*.log
+*.jks
+*.keystore
+*.env
+.env.*

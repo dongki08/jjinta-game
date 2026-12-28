@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">찐따 키우기</string>
+    <string name="title_activity_main">찐따 키우기</string>
+    <string name="package_name">kr.jjinta.game</string>
+    <string name="custom_url_scheme">kr.jjinta.game</string>
+</resources>
